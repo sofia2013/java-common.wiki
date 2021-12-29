@@ -1,0 +1,28 @@
+# 集合处理
+
+集合A:[a, b, b, c]
+集合B:[a, e, f]
+
+## 交集
+`Collection<String> union = CollectionUtils.union(listA, listB);`
+
+`交集结果：[a]`
+
+## 并集
+`Collection<String> union = CollectionUtils.union(listA, listB);`
+
+`并集结果：[a, b, b, c, e, f]`
+
+## 交集的补集
+`Collection<String> disjunction = CollectionUtils.disjunction(listA, listB);`
+
+`交集的补集结果   ：[b, b, c, e, f]`
+
+## 差集(集合相减)
+`Collection<String> subtract = CollectionUtils.subtract(listA, listB);`
+
+`差集(集合相减)结果   ：[2, 3, 4]`
+
+`Collection<String> subtract = CollectionUtils.subtract(listB, listA);`
+
+`差集(集合相减)结果   ：[5, 6]`
