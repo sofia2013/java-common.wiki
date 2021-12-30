@@ -26,3 +26,6 @@
 `Collection<String> subtract = CollectionUtils.subtract(listB, listA);`
 
 `差集(集合相减)结果   ：[5, 6]`
+
+# MySQL 查询包含了指定字段的表
+`select distinct TABLE_NAME from information_schema.`COLUMNS` where COLUMN_NAME='col_name1' and TABLE_SCHEMA='db_1'  `
