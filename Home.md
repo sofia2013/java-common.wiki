@@ -29,3 +29,6 @@
 
 # MySQL 查询包含了指定字段的表
 `select distinct TABLE_NAME from information_schema.`COLUMNS` where COLUMN_NAME='col_name1' and TABLE_SCHEMA='db_1'  `
+
+# List To Array
+`String[] array=list.toArray(new String[list.size()]);`
