@@ -32,3 +32,8 @@
 
 # List To Array
 `String[] array=list.toArray(new String[list.size()]);`
+
+# Array To List
+`1、List<String> list = new ArrayList<String>(Arrays.asList(array));`
+`2、List<String> list = new ArrayList<String>(array.length);`
+   `Collections.addAll(list, array);`
