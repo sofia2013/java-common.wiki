@@ -37,3 +37,10 @@
 `1、List<String> list = new ArrayList<String>(Arrays.asList(array));`
 `2、List<String> list = new ArrayList<String>(array.length);`
    `Collections.addAll(list, array);`
+
+# My SQL中的PRIMARY KEY、KEY、UNIQUE KEY的区别
+* PRIMARY KEY  主键索引，主键约束
+* KEY 普通索引，可以重复
+* UNIQUE KEY 唯一索引，唯一约束
+
+
