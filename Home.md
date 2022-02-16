@@ -45,3 +45,13 @@
 
 # List分批
 `List<List<String>> codesbatch= Lists.partition(codes, 100)`
+
+# 事务提交后处理，防止异步任务调用的时候，访问到的数据还未提交事务
+`TransactionSynchronizationManager.registerSynchronization(new TransactionSynchronizationAdapter() {`
+    `@SneakyThrows`
+    `@Override`
+    `public void afterCommit() {`
+     `// 事务提交完毕时，触发：fuu`
+           `fooService.fuu();`
+     `}`
+`});`
