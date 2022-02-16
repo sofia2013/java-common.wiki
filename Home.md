@@ -43,4 +43,5 @@
 * KEY 普通索引，可以重复
 * UNIQUE KEY 唯一索引，唯一约束
 
-
+# List分批
+`List<List<String>> codesbatch= Lists.partition(codes, 100)`
