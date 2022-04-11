@@ -55,3 +55,6 @@
            `fooService.fuu();`
      `}`
 `});`
+
+# @JsonInclude(JsonInclude.Include.NON_NULL)
+`属性值为null的不参与序列化`
