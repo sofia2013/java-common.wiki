@@ -58,3 +58,14 @@
 
 # @JsonInclude(JsonInclude.Include.NON_NULL)
 `属性值为null的不参与序列化`
+
+# 数学计算精度算法
+* 向上取整Math.ceil()
+** 举例：Math.ceil(11.4)=12; Math.ceil(-11.6)=-11
+* 向下取整Math.floor();
+** Math.floor(11.7)=11;Math.floor(-11.2)=-12
+* 四舍五入Math.round()
+** 顾名思义，四舍五入后取整，其算法为Math.round(x+0.5),即原来的数字加上0.5后再想下取整即可。
+举例：Math.round(11.5)=12;
+Math.round(-11.5)=-11;
+
